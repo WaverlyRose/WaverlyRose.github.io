@@ -1,0 +1,202 @@
+<!DOCTYPE html> <html lang="en"> <head> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"> <meta http-equiv="X-UA-Compatible" content="IE=edge"> <title> VIGIL | Waverly Rose Brim </title> <meta name="author" content="Waverly Rose Brim"> <meta name="description" content="A world-model verifier for autonomous surgical robots"> <meta name="keywords" content="surgical AI, surgical data science, surgical video understanding, hand pose estimation, computer vision, surgical robotics, medical AI"> <meta property="og:site_name" content="Waverly Rose Brim"> <meta property="og:type" content="website"> <meta property="og:title" content="Waverly Rose Brim | VIGIL"> <meta property="og:url" content="https://waverlyrose.github.io/projects/vigil/"> <meta property="og:description" content="A world-model verifier for autonomous surgical robots"> <meta property="og:image" content="https://waverlyrose.github.io/assets/img/waverly-rose-brim-og.jpg"> <meta property="og:locale" content="en"> <meta name="twitter:card" content="summary"> <meta name="twitter:title" content="VIGIL"> <meta name="twitter:description" content="A world-model verifier for autonomous surgical robots"> <meta name="twitter:image" content="https://waverlyrose.github.io/assets/img/waverly-rose-brim-og.jpg"> <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; font-src 'self' data: https:; media-src 'self' https:; frame-src 'self' https:; connect-src 'self' https:;"> <style>:root{--max-content-width:930px}</style> <link rel="stylesheet" href="/assets/css/tailwind.css?v=50c64c15cbb9fd1ce6056fdb8bcb4b62"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css" integrity="sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css" integrity="sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/scholar-icons@1.0.3/css/scholar-icons.css" integrity="sha256-VY3hHVj/hNX3fYG6wtbA6TcKJQl7+FthzGSyIB64klY=" crossorigin="anonymous"> <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&amp;display=swap"> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css?v=591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light"> <link rel="shortcut icon" href="/assets/img/favicon.png?v=8c9280e33b4f71c8388b6d6c4bf45d22"> <link rel="stylesheet" href="/assets/css/main.css?v=d41d8cd98f00b204e9800998ecf8427e"> <link rel="canonical" href="https://waverlyrose.github.io/projects/vigil/"> <script src="/assets/js/theme.js?v=7af685e2ba20b37fef545c97b8064050"></script> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-native.css?v=5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark"> <script>
+    initTheme();
+  </script> </head> <body class="fixed-top-nav "> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <a class="navbar-brand title font-weight-lighter" href="/"> <span class="font-weight-bold">Waverly Rose</span> Brim </a> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item "> <a class="nav-link" href="/">about </a> </li> <li class="nav-item active"> <a class="nav-link" href="/projects/">projects <span class="sr-only">(current)</span> </a> </li> <li class="nav-item "> <a class="nav-link" href="/talks/">talks </a> </li> <li class="nav-item "> <a class="nav-link" href="/publications/">publications </a> </li> <li class="nav-item "> <a class="nav-link" href="/cv/">CV </a> </li> <li class="nav-item"> <button id="search-toggle" type="button" title="Search" aria-label="Open search"> <span class="nav-link">ctrl k <i class="fa-solid fa-magnifying-glass"></i></span> </button> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="container mt-5" role="main"> <div class="post"> <header class="post-header"> <h1 class="post-title">VIGIL</h1> <p class="post-description">A world-model verifier for autonomous surgical robots</p> </header> <article> <style>.vigil-hero{position:relative;aspect-ratio:16 / 9;overflow:hidden;border-radius:.5rem;background:#000;margin:0 0 .4rem}.vigil-hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.vigil-hero-credit{font-size:.8rem;color:var(--global-text-color-light);margin-bottom:1.5rem}.vigil-verdicts{list-style:none;padding:0;margin:1rem 0 1.25rem;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.75rem}.vigil-verdicts li{border:1px solid var(--global-divider-color);border-radius:.5rem;padding:.75rem .9rem;background:var(--global-card-bg-color)}.vigil-verdicts strong{display:block;font-size:.85rem;letter-spacing:.08em;color:var(--global-theme-color)}.vigil-videos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin:1rem 0 .5rem}.vigil-videos figure{margin:0}.vigil-videos video{display:block;width:100%;height:auto;border-radius:.375rem;background:#000}.vigil-videos figcaption{font-size:.9rem;line-height:1.45;margin-top:.5rem}.vigil-verdict-tag{font-weight:600;letter-spacing:.06em;color:var(--global-theme-color)}.vigil-note{font-size:.9rem;color:var(--global-text-color-light)}@media(max-width:767px){.vigil-verdicts,.vigil-videos{grid-template-columns:1fr}}</style> <div class="vigil-hero"> <video class="vigil-hero-video" src="/assets/video/vigil-certify-ep6301.mp4" poster="/assets/img/projects/vigil-certify-ep6301.jpg" width="960" height="540" muted="" loop="" playsinline="" autoplay="" preload="auto" aria-label="Endoscope video of a da Vinci Research Kit driving a suture needle into ex vivo tissue"></video> </div> <p class="vigil-hero-credit">Recorded window shown at half speed. Video: Open-H-Embodiment, JHU LCSR SurgSync (Nelson et al. 2026), <a href="https://creativecommons.org/licenses/by/4.0/" rel="external nofollow noopener" target="_blank">CC BY 4.0</a>; cut and re-encoded.</p> <p>VIGIL is a world-model verifier, in development and not a medical device, that tells human surgeons when to supervise or intervene in autonomous robotic surgery. Before a robot moves, VIGIL checks the proposed motion against what the endoscope camera shows and returns one of three plain verdicts.</p> <ul class="vigil-verdicts"> <li> <strong>CERTIFY</strong> The evidence supports the motion.</li> <li> <strong>ABSTAIN</strong> A surgeon should review or step in.</li> <li> <strong>BLIND</strong> VIGIL cannot see; a surgeon takes over.</li> </ul> <h2 id="watch">Watch</h2> <p>Each clip is a real 2-second window of an ex vivo suturing task, on tissue outside a living body with no patients involved, recorded on a da Vinci Research Kit. VIGIL received the video and the robot’s motion for that window and returned the verdict shown. Nothing is staged: every verdict and score is copied from VIGIL’s recorded output.</p> <div class="vigil-videos"> <figure> <video src="/assets/video/vigil-certify-ep6301.mp4" poster="/assets/img/projects/vigil-certify-ep6301.jpg" width="960" height="540" muted="" loop="" playsinline="" controls="" preload="metadata" aria-label="Endoscope video of a needle entry bite on a da Vinci Research Kit; VIGIL returned CERTIFY"></video> <figcaption><span class="vigil-verdict-tag">CERTIFY</span> · needle entry bite · episode 6301. The motion sent is the motion recorded with this scene. View quality 1.00; motion fits the scene 0.91.</figcaption> </figure> <figure> <video src="/assets/video/vigil-abstain-ep6501.mp4" poster="/assets/img/projects/vigil-abstain-ep6501.jpg" width="960" height="540" muted="" loop="" playsinline="" controls="" preload="metadata" aria-label="Endoscope video of a needle entry bite paired with motion from a different subtask; VIGIL returned ABSTAIN"></video> <figcaption><span class="vigil-verdict-tag">ABSTAIN</span> · needle entry bite · episode 6501, sent with real motion recorded during a thread pull-through in episode 6604. View quality 1.00; motion fits the scene 0.07.</figcaption> </figure> </div> <p class="vigil-note">The second clip is a deliberate mismatch from the test set. The motion was never altered or synthesized; real video and real motion that did not belong together were combined. Video: Open-H-Embodiment, JHU LCSR SurgSync (Nelson et al. 2026), <a href="https://creativecommons.org/licenses/by/4.0/" rel="external nofollow noopener" target="_blank">CC BY 4.0</a>; cut and re-encoded.</p> <h2 id="why-it-matters">Why it matters</h2> <p>Surgical robots are learning to act on their own, and someone has to know when to step in. AI policies trained on recorded demonstrations can now carry out parts of surgical tasks, such as driving a needle or tying a knot, on research robots. The newest open model for medical robotics, GR00T-H, completes end-to-end suturing in 25% of trials, and its authors write that it “has no way to detect or respond to unexpected events” (Nelson et al. 2026).</p> <p>A policy cannot reliably check itself: its confidence comes from the same model and the same inputs that produced the motion. VIGIL is an independent second opinion. It watches the endoscope video and the robot’s motion together and tells the supervising surgeon, in one of three plain verdicts, whether the motion is supported or whether a human should supervise more closely or intervene.</p> <h2 id="where-it-sits">Where it sits</h2> <p>VIGIL is a checkpoint between the AI, the robot, and the surgeon. An autonomy policy proposes the robot’s next motion. Before that motion is sent, the system running the robot asks VIGIL whether it fits what the camera shows. VIGIL has no connection to the robot: it only answers, and it never moves the robot. Unless the answer is CERTIFY, the system running the robot pauses it and alerts the supervising surgeon, who decides whether to approve the motion, change it, or take over. If no answer arrives, the robot also pauses: silence never counts as approval.</p> <p>So far VIGIL has been tested only offline, on recorded data. No robot was in the loop and no proposed motion was gated. The operating room is the long-term goal, not a claim: it would need clinical data, clinical validation, and regulatory clearance.</p> <h2 id="how-it-works">How it works</h2> <ul> <li> <strong>See.</strong> A video world model, V-JEPA 2, reads each 2-second endoscope clip. VIGIL also checks that the view is clear enough to judge at all.</li> <li> <strong>Compare.</strong> VIGIL scores whether the robot’s motion fits that scene, and whether recorded expert demonstrations cover this kind of moment.</li> <li> <strong>Decide.</strong> Fixed, inspectable rules turn the evidence into CERTIFY, ABSTAIN, or BLIND. When in doubt, VIGIL asks for the surgeon rather than guessing. A CERTIFY means only that the motion is consistent with the data supplied; fabricated but well-formed sensor data could still obtain one.</li> </ul> <p>Of the visual models compared, the world model let VIGIL confirm 2.7 times as many correct motions as the next best, without confirming a single mismatch.</p> <h2 id="results">Results</h2> <p>Cautious by design. On recordings from an operator it never trained on, VIGIL did not approve a single mismatched motion. It is deliberately strict: when it is unsure, it hands the decision to a human. Its verdicts measure agreement with expert demonstrations, not clinical safety, which is neither measured nor claimed.</p> <div class="table-responsive"> <table class="table table-sm"> <tbody> <tr> <th scope="row">Mismatches certified</th> <td>0 of 14 scored test pairings</td> </tr> <tr> <th scope="row">Certifications that were correct</th> <td>100%</td> </tr> <tr> <th scope="row">Matching windows certified</th> <td>38%; the rest were held for human review</td> </tr> <tr> <th scope="row">Congruence AUROC</th> <td>0.87 (how well the score separates matching from mismatched motion; 1.0 is perfect)</td> </tr> <tr> <th scope="row">Test set</th> <td>54 scored examples; operator held out from training</td> </tr> </tbody> </table> </div> <p>These examples come from one held-out operator on one robot platform, which is too narrow for general claims. The main finding points to the next step. VIGIL learned to recognize the motion that was actually recorded with a video, so it also turns away some other motions that would fit the scene. Teaching it what any appropriate motion looks like is the work in progress.</p> <h2 id="about">About</h2> <p>VIGIL (Video-based Independent Gate for Imitation-Learned policies) is my research at Johns Hopkins University. The work began in EN.705.704 Rapid AI Systems in Fall 2026.</p> <p><a href="/projects/">← All projects</a></p> <script>
+  (function () {
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var hero = document.querySelector('.vigil-hero-video');
+    if (hero) {
+      var slow = function () { hero.defaultPlaybackRate = 0.5; hero.playbackRate = 0.5; };
+      slow();
+      hero.addEventListener('loadedmetadata', slow);
+      if (reduce) { hero.removeAttribute('autoplay'); hero.pause(); }
+    }
+    if (reduce || !('IntersectionObserver' in window)) return;
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { var p = e.target.play(); if (p && p.catch) p.catch(function () {}); }
+        else { e.target.pause(); }
+      });
+    }, { threshold: 0.5 });
+    document.querySelectorAll('.vigil-videos video, .vigil-hero-video').forEach(function (v) { io.observe(v); });
+  })();
+</script> </article> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 Waverly Rose Brim. </div> </footer> <script>
+  window.alFolio = {
+    compatBootstrap: false
+  };
+</script> <script src="/assets/js/nav-toggle.js?v=141bd79a73ebc0f0b6ea58e440ae79fc"></script> <script defer src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script> <script defer src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script> <script defer src="/assets/js/masonry.js?v=e49affc7bd2646f6acdad1dbe02c2359" type="text/javascript"></script> <script defer type="text/javascript" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js" integrity="sha256-MASABpB4tYktI2Oitl4t+78w/lyA+D7b/s9GEP0JOGI=" crossorigin="anonymous"></script> <script src="/assets/al_math/js/mathjax-setup.js"></script> <script defer src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6" crossorigin="anonymous"></script> <script src="/assets/js/tooltips-setup.js?v=fe487e99db6c43751e6e7bdb2d6a0611"></script> <script src="/assets/js/no_defer.js?v=53b1b1a645525975c963ce8bf8bfefcf"></script> <script defer src="/assets/js/common.js?v=87baac90f765f2f3362dcf6aaf312a8a"></script> <script defer src="/assets/js/copy_code.js?v=c8a01c11a92744d44b093fc3bda915df" type="text/javascript"></script> <script defer src="/assets/js/jupyter_new_tab.js?v=896d254890d9b47f0281f63bfccf0dee"></script> <script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script> <script async src="https://badge.dimensions.ai/badge.js"></script> <script defer src="https://cdn.jsdelivr.net/npm/medium-zoom@1.1.0/dist/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous"></script> <script defer src="/assets/al_img_tools/js/zoom.js"></script> <script defer src="/assets/js/progress-bar.js?v=499464c5c63ced6cf7ad62509f1e2610" type="text/javascript"></script> <script src="https://cdn.jsdelivr.net/npm/vanilla-back-to-top@7.2.1/dist/vanilla-back-to-top.min.js" integrity="sha256-uMJJ3EoTyfRBoTbR+lrfu1uRQ87RZG8AR3cVNuQVeFg=" crossorigin="anonymous"></script> <script>
+    addBackToTop();
+  </script> <script type="module" src="/assets/al_search/js/search/ninja-keys.min.js"></script> <ninja-keys hidebreadcrumbs noautoloadmdicons placeholder="Type to start searching"></ninja-keys> <script src="/assets/al_search/js/search-setup.js"></script> <script>
+// get the ninja-keys element
+const ninja = document.querySelector('ninja-keys');
+
+// add the home and posts menu items
+ninja.data = [{
+    id: "nav-about",
+    title: "about",
+    section: "Navigation",
+    handler: () => {
+      window.location.href = "/";
+    },
+  },{id: "nav-projects",
+          title: "projects",
+          description: "Current and past research projects in clinical AI, computer vision, and biomedical ML.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/projects/";
+          },
+        },{id: "nav-talks",
+          title: "talks",
+          description: "Talks, workshops, and posters on surgical AI and fairness in clinical machine learning.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/talks/";
+          },
+        },{id: "nav-publications",
+          title: "publications",
+          description: "Peer-reviewed publications in neuro-oncology AI, medical imaging, and clinical machine learning.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/publications/";
+          },
+        },{id: "nav-cv",
+          title: "CV",
+          description: "Curriculum vitae — research, experience, and publications.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/cv/";
+          },
+        },{id: "news-spine-oncology-llm-rag-service-shipped-to-yale-neurosurgery-tumor-boards",
+          title: 'Spine oncology LLM/RAG service shipped to Yale Neurosurgery tumor boards.',
+          description: "",
+          section: "News",},{id: "news-concluded-postgraduate-research-on-multimodal-meningioma-characterization-in-the-gunel-lab-at-yale-neurosurgery",
+          title: 'Concluded postgraduate research on multimodal meningioma characterization in the Gunel Lab at Yale...',
+          description: "",
+          section: "News",},{id: "news-completed-the-surgical-data-science-summer-school-at-the-institute-of-image-guided-surgery-ihu-strasbourg",
+          title: 'Completed the Surgical Data Science Summer School at the Institute of Image-Guided Surgery...',
+          description: "",
+          section: "News",},{id: "news-released-mindeye2-demo-an-apple-silicon-optimized-port-of-mindeye2-scotti-et-al-international-conference-on-machine-learning-icml-2024-for-fmri-to-image-reconstruction",
+          title: 'Released MindEye2-Demo: an Apple Silicon–optimized port of MindEye2 (Scotti et al., International Conference...',
+          description: "",
+          section: "News",},{id: "news-manuscript-in-preparation-on-soft-knn-imputation-for-subgroup-fair-icu-mortality-prediction-on-mimic-iv",
+          title: 'Manuscript in preparation on soft-kNN imputation for subgroup-fair ICU mortality prediction on MIMIC-IV....',
+          description: "",
+          section: "News",},{id: "news-presented-the-scrub-poster-on-gloved-hand-pose-estimation-at-the-women-in-machine-learning-symposium-at-the-international-conference-on-machine-learning-icml-2026-in-seoul-johns-hopkins-story",
+          title: 'Presented the SCRUB poster on gloved-hand pose estimation at the Women in Machine...',
+          description: "",
+          section: "News",},{id: "news-led-the-afrotech-2026-healthstack-workshop-building-fairness-into-the-data-supply-chain-in-houston-in-partnership-with-nvidia-participants-received-complimentary-nvidia-deep-learning-institute-course-codes-to-take-an-nvidia-course-run-the-full-workshop-online-program",
+          title: 'Led the AFROTECH 2026 HealthStack workshop “Building Fairness Into the Data Supply Chain”...',
+          description: "",
+          section: "News",},{id: "projects-vigil",
+          title: 'VIGIL',
+          description: "A world-model verifier for autonomous surgical robots",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/vigil/";
+            },},{id: "projects-scrub",
+          title: 'SCRUB',
+          description: "Feature collapse and partial signal recovery in gloved-hand pose estimation",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/1_scrub/";
+            },},{id: "projects-spine-oncology-rag-service",
+          title: 'Spine Oncology RAG Service',
+          description: "Production LLM/RAG system for spine tumor boards",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/2_spine_rag/";
+            },},{id: "projects-mindeye2-demo",
+          title: 'MindEye2-Demo',
+          description: "Apple Silicon port of fMRI-to-image reconstruction",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/3_mindeye2/";
+            },},{id: "projects-soft-knn-icu-mortality",
+          title: 'Soft-kNN ICU Mortality',
+          description: "Subgroup-fair calibration for ICU mortality prediction on MIMIC-IV",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/4_soft_knn/";
+            },},{id: "projects-meningioma-multimodal-pipeline",
+          title: 'Meningioma Multimodal Pipeline',
+          description: "Computational pathology and genomics for tumor microenvironments",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/5_meningioma/";
+            },},{id: "projects-circlage",
+          title: 'Circlage',
+          description: "Real-time surgical skill assessment via computer vision",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/6_circlage/";
+            },},{id: "projects-genetically-encoded-voltage-indicators",
+          title: 'Genetically Encoded Voltage Indicators',
+          description: "Neural decoding under the DARPA NESD program",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/7_gevi/";
+            },},{id: "projects-lumisense",
+          title: 'LumiSense',
+          description: "Sensing-guided cannula for safer deep anterior lamellar keratoplasty",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/8_lumisense/";
+            },},{id: "projects-peritoneal-seeding-detection",
+          title: 'Peritoneal Seeding Detection',
+          description: "Intraoperative decision support for biopsy selection in diagnostic laparoscopy",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/9_peritoneal_seeding/";
+            },},{
+        id: 'social-email',
+        title: 'email',
+        section: 'Socials',
+        handler: () => {
+          window.open("mailto:%77%72%62@%77%61%76%65%72%6C%79%72%6F%73%65.%69%6F", "_blank");
+        },
+      },{
+        id: 'social-github',
+        title: 'GitHub',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://github.com/WaverlyRose", "_blank");
+        },
+      },{
+        id: 'social-linkedin',
+        title: 'LinkedIn',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://www.linkedin.com/in/waverlyrosebrim", "_blank");
+        },
+      },{
+        id: 'social-scholar',
+        title: 'Google Scholar',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://scholar.google.com/citations?user=VwZLAXoAAAAJ", "_blank");
+        },
+      },{
+        id: 'social-orcid',
+        title: 'ORCID',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://orcid.org/0000-0001-5921-1062", "_blank");
+        },
+      },{
+      id: 'light-theme',
+      title: 'Change theme to light',
+      description: 'Change the theme of the site to Light',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("light");
+      },
+    },
+    {
+      id: 'dark-theme',
+      title: 'Change theme to dark',
+      description: 'Change the theme of the site to Dark',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("dark");
+      },
+    },
+    {
+      id: 'system-theme',
+      title: 'Use system default theme',
+      description: 'Change the theme of the site to System Default',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("system");
+      },
+    },];
+
+</script> <script src="/assets/al_search/js/shortcut-key.js"></script> </body> </html>
