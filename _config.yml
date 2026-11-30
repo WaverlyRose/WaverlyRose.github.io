@@ -9,11 +9,11 @@ last_name: Brim
 contact_note: >
   Email is the best way to reach me for research and collaboration.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  AI research engineer at Yale Neurosurgery and Johns Hopkins. Computer vision, foundation models, clinical decision systems.
+  Waverly Rose Brim is an AI research engineer in surgical data science, working on computer vision and surgical robotics. M.S. in Artificial Intelligence, Johns Hopkins University (May 2027).
 footer_text:
-keywords: jekyll, jekyll-theme, academic-website, portfolio-website # add your own keywords or leave empty
+keywords: surgical AI, surgical data science, surgical video understanding, hand pose estimation, computer vision, surgical robotics, medical AI
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
-icon: ⚛️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
+icon: favicon.png # a real image file (not an emoji) so search engines can show it next to results
 
 url: https://waverlyrose.github.io # the base hostname & protocol for your site
 baseurl: # the subpath of your site, e.g. /blog/. Leave blank for root
@@ -95,9 +95,9 @@ max_width: 930px
 # -----------------------------------------------------------------------------
 # Display links to the page with a preview object on social media.
 # see https://schema.org/docs/faq.html for more information
-serve_og_meta: false # Include Open Graph meta tags in the HTML head
+serve_og_meta: true # Include Open Graph meta tags in the HTML head
 serve_schema_org: false # Include Schema.org in the HTML head
-og_image: # The site-wide (default for all links) Open Graph preview image
+og_image: https://waverlyrose.github.io/assets/img/waverly-rose-brim-og.jpg # The site-wide (default for all links) Open Graph preview image
 
 # -----------------------------------------------------------------------------
 # Analytics and search engine verification
@@ -156,17 +156,7 @@ disqus_shortname: al-folio # put your disqus shortname
 # If you have blog posts published on medium.com or other external sources,
 # you can display them in your blog by adding a link to the RSS feed.
 # Optional: Set default categories and tags for posts from each source.
-external_sources:
-  - name: medium.com
-    rss_url: https://medium.com/@al-folio/feed
-    categories: [external-posts]
-    tags: [medium]
-  - name: Google Blog
-    posts:
-      - url: https://blog.google/technology/ai/google-gemini-update-flash-ai-assistant-io-2024/
-        published_date: 2024-05-14
-    categories: [external-posts]
-    tags: [google]
+external_sources: [] # template demo feeds removed; add your own blog feeds here
 
 # -----------------------------------------------------------------------------
 # Newsletter
@@ -187,7 +177,7 @@ collections:
   news:
     defaults:
       layout: post
-    output: true
+    output: false # news items show inline on the homepage and /news/; no thin per-item pages
   projects:
     output: true
   teachings:
@@ -234,6 +224,19 @@ exclude:
   # Demo collections hidden from the site + search until real content is added
   - _books
   - _teachings
+  # Template demo posts and pages kept in the repo but not published or indexed
+  - _posts
+  - _pages/blog.md
+  - _pages/books.md
+  - _pages/teaching.md
+  - _pages/dropdown.md
+  - _pages/plugins.md
+  # Repo housekeeping files that should not be served publicly
+  - AGENTS.md
+  - CLAUDE.md
+  - requirements.txt
+  - test/
+  - WRBHEADSHOT.jpg
   - purgecss.config.js
   - README.md
   - readme_preview/
@@ -400,7 +403,7 @@ filtered_bibtex_keywords:
   ]
 
 # Maximum number of authors to be shown for each publication (more authors are visible on click)
-max_author_limit: 3 # leave blank to always show all authors
+max_author_limit: 4 # leave blank to always show all authors
 more_authors_animation_delay: 10 # more authors are revealed on click using animation; smaller delay means faster animation
 
 # Enables publication thumbnails. If disabled, none of the publications will display thumbnails, even if specified in the bib entry.

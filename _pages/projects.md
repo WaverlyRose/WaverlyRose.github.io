@@ -4,7 +4,7 @@ title: projects
 permalink: /projects/
 description: Current and past research projects in clinical AI, computer vision, and biomedical ML.
 nav: true
-nav_order: 3
+nav_order: 2
 display_categories: [current, past]
 horizontal: false
 ---

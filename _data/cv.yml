@@ -3,7 +3,7 @@ cv:
   label: AI Research Engineer · Computational Medicine
   email: wrb@waverlyrose.io
   location: New York Metropolitan Area
-  image: prof_pic.jpg
+  image: waverly-rose-brim.jpg
   summary: AI research engineer at the intersection of foundation models and biological data, with a track record of shipping production-grade ML systems for clinical use. Deep fluency in scientific data workflows across genomics, digital pathology, and biomedical imaging, grounded in wet-lab experience from a DARPA-funded neural engineering program. Research interests are multimodal foundation models, biomedical representation learning, clinical decision systems, and computational pathology.
 
   social_networks:
@@ -22,8 +22,9 @@ cv:
         area: Artificial Intelligence
         studyType: Master of Science
         start_date: 2022-09
-        end_date: 2026-12
+        end_date: 2027-05
         highlights:
+          - "Expected completion: May 2027"
           - "Coursework: Deep Learning for Computer Vision (A+), AI in Healthcare (A+), Medical Device Innovation and Design (A+), Applied Machine Learning (A), Artificial Intelligence (A), Creating AI-Enabled Systems (A), Algorithms for Data Science (A)"
           - "Independent research in surgical computer vision"
 
@@ -101,7 +102,7 @@ cv:
       - name: SCRUB — Surgical Gloved-Hand Pose Estimation
         summary: Computer vision system for surgical hand pose estimation under domain shift, addressing the gap between bare-skin-trained pose models and the gloved-hand reality of operating rooms.
         highlights:
-          - Accepted to the WiML Symposium at ICML 2026
+          - Accepted to the Women in Machine Learning (WiML) Symposium at the International Conference on Machine Learning (ICML) 2026
           - Code release planned alongside the MICCAI 2027 submission window
 
       - name: Production LLM/RAG Service for Spine Oncology Decision Support
@@ -111,7 +112,7 @@ cv:
       - name: MindEye2-Demo
         url: https://github.com/WaverlyRose/mindeye2-demo
         highlights:
-          - "Apple Silicon–optimized port of MindEye2 (Scotti et al., ICML 2024) for fMRI-to-image reconstruction. Reduced parameter count from ~200M+ to ~40M and memory footprint from 20+ GB to <6 GB while preserving >90% of original reconstruction quality."
+          - "Apple Silicon–optimized port of MindEye2 (Scotti et al., International Conference on Machine Learning (ICML) 2024) for fMRI-to-image reconstruction. Reduced parameter count from ~200M+ to ~40M and memory footprint from 20+ GB to <6 GB while preserving >90% of original reconstruction quality."
 
       - name: Soft-kNN ICU Mortality
         highlights:

@@ -95,7 +95,7 @@ The largest gap is a public, subject-disjoint gloved-webcam benchmark with front
 
 ## Status
 
-- Accepted to the WiML Symposium at ICML 2026.
+- Accepted to the Women in Machine Learning (WiML) Symposium at the International Conference on Machine Learning (ICML) 2026.
 - Manuscript in preparation for the MICCAI 2027 submission window.
 - Code release planned after the MICCAI 2027 submission.
 - Public gloved-webcam benchmark in early development.
